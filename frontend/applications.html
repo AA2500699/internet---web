@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Applications | TalentBridge</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314213d'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23f2a541'%3ETB%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="nav">
+    <a class="brand" href="index.html">Talent<span>Bridge</span></a>
+  </nav>
+
+  <main class="page">
+    <div class="page-header">
+      <div>
+        <h1>My Applications</h1>
+        <p class="subtitle">The status of every job you applied for.</p>
+      </div>
+      <a href="jobs.html" class="btn btn-teal">Find more jobs</a>
+    </div>
+
+    <div class="card table-wrap" id="applications">
+      <p class="placeholder">Loading...</p>
+    </div>
+
+    <div class="card">
+      <h3>What the statuses mean</h3>
+      <ul class="list">
+        <li><span><span class="badge badge-submitted">Submitted</span></span><span class="small">We received your application.</span></li>
+        <li><span><span class="badge badge-under-review">Under Review</span></span><span class="small">HR is reviewing your CV.</span></li>
+        <li><span><span class="badge badge-interview">Interview</span></span><span class="small">You are invited to an interview. HR will contact you.</span></li>
+        <li><span><span class="badge badge-accepted">Accepted</span></span><span class="small">Congratulations, you got the job.</span></li>
+        <li><span><span class="badge badge-rejected">Rejected</span></span><span class="small">The application was not successful this time.</span></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TalentBridge. All rights reserved.</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/applications.js"></script>
+</body>
+</html>

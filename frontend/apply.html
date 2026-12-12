@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply | TalentBridge</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314213d'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23f2a541'%3ETB%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="nav">
+    <a class="brand" href="index.html">Talent<span>Bridge</span></a>
+  </nav>
+
+  <main class="page form-page">
+    <div class="form-card wide">
+      <h1>Apply for this job</h1>
+      <p class="subtitle" id="jobTitle">Loading...</p>
+      <div id="formAlert" class="alert"></div>
+
+      <form id="applyForm" novalidate>
+        <div class="input-group">
+          <label for="coverLetter">Cover letter</label>
+          <textarea id="coverLetter" maxlength="5000" placeholder="Tell us why you are a good fit for this role (at least 20 characters)" required></textarea>
+          <span class="hint"><span id="charCount">0</span> / 5000 characters</span>
+          <span class="field-error"></span>
+        </div>
+
+        <div class="input-group">
+          <label for="cv">CV (PDF only, max 2 MB)</label>
+          <input type="file" id="cv" accept="application/pdf,.pdf" required />
+          <span class="field-error"></span>
+        </div>
+
+        <button type="submit" id="submitBtn">Submit application</button>
+      </form>
+
+      <p class="switch"><a href="jobs.html">&larr; Back to jobs</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TalentBridge. All rights reserved.</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/apply.js"></script>
+</body>
+</html>

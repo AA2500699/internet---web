@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | TalentBridge</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314213d'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23f2a541'%3ETB%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="nav">
+    <a class="brand" href="index.html">Talent<span>Bridge</span></a>
+  </nav>
+
+  <main class="page form-page">
+    <form id="loginForm" class="form-card" novalidate>
+      <h1>Login</h1>
+      <p class="subtitle">Welcome back to TalentBridge</p>
+      <div id="formAlert" class="alert"></div>
+
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" autocomplete="email" required />
+        <span class="field-error"></span>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" autocomplete="current-password" required />
+        <span class="field-error"></span>
+      </div>
+
+      <button type="submit">Login</button>
+
+      <p class="switch"><a href="forgot-password.html">Forgot your password?</a></p>
+      <p class="switch">No account yet? <a href="signup.html" id="signupLink">Sign up</a></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TalentBridge. All rights reserved.</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

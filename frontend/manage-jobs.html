@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Jobs | TalentBridge</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314213d'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23f2a541'%3ETB%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="nav">
+    <a class="brand" href="index.html">Talent<span>Bridge</span></a>
+  </nav>
+
+  <main class="page">
+    <div class="page-header">
+      <div>
+        <h1>Manage Jobs</h1>
+        <p class="subtitle">Post, edit, close and delete job listings.</p>
+      </div>
+      <button type="button" class="btn-teal" id="newJobBtn">+ Post a job</button>
+    </div>
+
+    <div id="pageAlert" class="alert"></div>
+    <div class="card table-wrap" id="jobsTable">
+      <p class="placeholder">Loading...</p>
+    </div>
+
+    <dialog id="jobDialog">
+      <form id="jobForm" novalidate>
+        <h2 id="jobDialogTitle">Post a job</h2>
+        <p class="subtitle">Fields marked * are required.</p>
+        <div id="jobFormAlert" class="alert"></div>
+
+        <div class="input-group">
+          <label for="title">Title *</label>
+          <input type="text" id="title" maxlength="150" required />
+          <span class="field-error"></span>
+        </div>
+        <div class="form-row">
+          <div class="input-group">
+            <label for="department">Department *</label>
+            <input type="text" id="department" maxlength="100" required />
+            <span class="field-error"></span>
+          </div>
+          <div class="input-group">
+            <label for="location">Location *</label>
+            <input type="text" id="location" maxlength="100" required />
+            <span class="field-error"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="input-group">
+            <label for="jobType">Type *</label>
+            <select id="jobType"></select>
+            <span class="field-error"></span>
+          </div>
+          <div class="input-group">
+            <label for="salaryRange">Salary range</label>
+            <input type="text" id="salaryRange" maxlength="100" placeholder="e.g. EGP 15,000 - 20,000" />
+            <span class="field-error"></span>
+          </div>
+        </div>
+        <div class="input-group">
+          <label for="description">Description *</label>
+          <textarea id="description" maxlength="5000" required></textarea>
+          <span class="field-error"></span>
+        </div>
+        <div class="input-group">
+          <label for="requirements">Requirements</label>
+          <textarea id="requirements" maxlength="5000" placeholder="One per line"></textarea>
+          <span class="field-error"></span>
+        </div>
+
+        <div class="dialog-actions">
+          <button type="button" class="btn-outline" id="cancelJob">Cancel</button>
+          <button type="submit" id="saveJob">Save job</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TalentBridge. All rights reserved.</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/manage-jobs.js"></script>
+</body>
+</html>
