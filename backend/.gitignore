@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+logs
+*.log
+npm-debug.log*
+
+# Uploaded CVs are private data, never commit them
+uploads/cvs/*
+!uploads/cvs/.gitkeep
